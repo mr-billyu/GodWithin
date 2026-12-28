@@ -372,11 +372,43 @@ Whenever we are doing well we are always doing enough and doing it sufficiently 
 
 &&
 
-Since Baptism, God Himself has come to dwell within me. In joy and in sorrow, in light and in darkness, He remains within me. By day and by night in labor and in rest, His presence abides in me. Let me not forget, let me not neglect this God within me. I need only turn inward to be  with  my God who dwells in me. He longs to hear my voice. He delights when I remember Him. My greatest treasure-- the living God within me. Only sin, freely chosen, can drive this God from me. Oh wat deslolation that would be, living without God within me. But don't despair, the Sacrament of Reconcilliation can bring God within me back. O what a loving God we have.
+Since Baptism, God Himself has come to dwell within me.
+
+In joy and in sorrow, in light and in darkness, He remains within me. 
+
+By day and by night in labor and in rest, His presence abides in me. 
+
+Let me not forget, let me not neglect this God within me. 
+
+I need only turn inward to be  with  my God who dwells in me. 
+
+He longs to hear my voice. He delights when I remember Him. 
+
+My greatest treasure-- the living God within me. 
+
+Only sin, freely chosen, can drive this God from me. 
+
+Oh what deslolation that would be, living without God within me. 
+
+But don't despair, the Sacrament of Reconcilliation can bring God within me back. 
+
+O what a loving God we have.
 
 &&
 
-Lord, I believe You are here. Not far away, not hidden in the clouds-- but here within me. You are the life of my soul, the light that burns quietly beneath my thoughts, the peace that waits within me. I turn inward now, not to find myself, but to find You, living in me. Jesus, You dwell in ny heart through grace. You have made my soul Your home. Let me rest in Your presence -- not speaking much, just being with You. (Pause here for silent awareness of simply "being with Him.") Lord, drive out all that is not of You. Cleanse the shadows, heal the wounds, until my heart is a clear dwelling for your light. Remain with me, and help me remain with You-- in this moment, and through the day ahead. Amen.
+Lord, I believe You are here. Not far away, not hidden in the clouds-- but here within me. 
+
+You are the life of my soul, the light that burns quietly beneath my thoughts, the peace that waits within me. 
+
+I turn inward now, not to find myself, but to find You, living in me. 
+
+Jesus, You dwell in ny heart through grace. You have made my soul Your home. Let me rest in Your presence -- not speaking much, just being with You. 
+
+(Pause here for silent awareness of simply "being with Him.") 
+
+Lord, drive out all that is not of You. Cleanse the shadows, heal the wounds, until my heart is a clear dwelling for your light. 
+
+Remain with me, and help me remain with You-- in this moment, and through the day ahead. Amen.
 
 &&
 
